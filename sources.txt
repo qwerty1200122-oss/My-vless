@@ -1,0 +1,7 @@
+# Один URL на строку. Строки с # игнорируются.
+# Проверьте, что ссылки открываются в браузере (особенно Au1rxx).
+https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/top100.txt
+https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/protocols/vless.txt
+https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/v2ray-base64-NL.txt
+https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/v2ray-base64-DE.txt
+https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/v2ray-base64-FI.txt

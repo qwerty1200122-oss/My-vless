@@ -1,0 +1,26 @@
+{
+  "Name": "RU Split",
+  "GlobalProxy": "true",
+  "RemoteDNSType": "DoH",
+  "RemoteDNSDomain": "https://cloudflare-dns.com/dns-query",
+  "RemoteDNSIP": "1.1.1.1",
+  "DomesticDNSType": "DoH",
+  "DomesticDNSDomain": "https://common.dot.dns.yandex.net/dns-query",
+  "DomesticDNSIP": "77.88.8.8",
+  "Geoipurl": "https://github.com/runetfreedom/russia-v2ray-rules-dat/releases/latest/download/geoip.dat",
+  "Geositeurl": "https://github.com/runetfreedom/russia-v2ray-rules-dat/releases/latest/download/geosite.dat",
+  "LastUpdated": "",
+  "DnsHosts": {
+    "cloudflare-dns.com": "1.1.1.1",
+    "dns.google": "8.8.8.8"
+  },
+  "RouteOrder": "block-proxy-direct",
+  "DirectSites": ["geosite:private", "geosite:category-ru", "geosite:ru-available-only-inside"],
+  "DirectIp": ["geoip:private", "geoip:ru", "10.0.0.0/8", "172.16.0.0/12", "192.168.0.0/16", "169.254.0.0/16", "224.0.0.0/4", "255.255.255.255"],
+  "ProxySites": ["geosite:ru-blocked", "geosite:youtube", "geosite:discord", "geosite:instagram", "geosite:openai", "geosite:telegram"],
+  "ProxyIp": ["geoip:ru-blocked"],
+  "BlockSites": ["geosite:category-ads-all"],
+  "BlockIp": [],
+  "DomainStrategy": "IPIfNonMatch",
+  "FakeDNS": "false"
+}
