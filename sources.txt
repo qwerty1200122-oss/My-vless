@@ -1,4 +1,16 @@
 # Один URL на строку. Строки с # игнорируются.
 # Проверьте, что ссылки открываются в браузере (особенно Au1rxx).
+# 1. Главные списки под белые списки и мобильный интернет в РФ (GitLab зеркала — работают без сбоев)
 https://gitlab.com/igareck/vpn-configs-for-russia/-/raw/main/Vless-Reality-White-Lists-Rus-Mobile.txt
 https://gitlab.com/igareck/vpn-configs-for-russia/-/raw/main/WHITE-CIDR-RU-checked.txt
+https://gitlab.com/igareck/vpn-configs-for-russia/-/raw/main/BLACK_VLESS_RUS.txt
+
+# 2. Российские агрегаторы с обходом по SNI и чистыми VLESS/XHTTP/HY2
+https://raw.githubusercontent.com/kort0881/vpn-vless-configs-russia/main/githubmirror/clean/vless.txt
+https://raw.githubusercontent.com/kort0881/vpn-vless-configs-russia/main/githubmirror/ru-sni/vless_ru.txt
+https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/verified_configs.txt
+
+# 3. Резервные паки (Cloudflare Workers + Hysteria2 + Reality)
+https://raw.githubusercontent.com/svinakraft-maker/FlareFeed/main/sub.txt
+https://raw.githubusercontent.com/wlunlocker/vpn-configs/main/sub.txt
+https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/23.1.txt
