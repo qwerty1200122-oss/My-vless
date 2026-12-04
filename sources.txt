@@ -1,9 +1,7 @@
 # Один URL на строку. Строки с # игнорируются.
 # Проверьте, что ссылки открываются в браузере (особенно Au1rxx).
-https://gitlab.com/igareck/vpn-configs-for-russia/-/raw/main/Vless-Reality-White-Lists-Rus-Mobile.txt
-https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/Vless-Reality-White-Lists-Rus-Mobile.txt
-https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS.txt
-https://raw.githubusercontent.com/kort0881/vpn-vless-configs-russia/main/githubmirror/clean/vless.txt
-https://raw.githubusercontent.com/kort0881/vpn-vless-configs-russia/main/githubmirror/ru-sni/vless_ru.txt
-https://raw.githubusercontent.com/svinakraft-maker/FlareFeed/main/sub.txt
-https://raw.githubusercontent.com/wlunlocker/vpn-configs/main/sub.txt
+https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/top100.txt
+https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/protocols/vless.txt
+https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/v2ray-base64-NL.txt
+https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/v2ray-base64-DE.txt
+https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/v2ray-base64-FI.txt
