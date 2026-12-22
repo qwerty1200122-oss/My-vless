@@ -1,7 +1,6 @@
 # profile-title: LongLife Multi-RU
 # profile-update-interval: 1
-vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?type=grpc&security=reality&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&sni=dl.google.com&mode=gun&serviceName=grpc-tunnel&fp=chrome#%F0%9F%87%B3%F0%9F%87%B4%20Norway%20%7C%20%5B%2ACIDR%5D
-vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?sni=renderer-bridge-1-707.mirra.now&alpn=h2&type=grpc&serviceName=VideoRenderer&security=tls&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D
+vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?sni=renderer-bridge-1-707.mirra.now&alpn=h2&type=grpc&serviceName=VideoRenderer&security=tls&fp=chrome#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D
 vless://166d4362-62c4-4ae4-a8b7-4ccfe808d360@199.34.228.50:443?security=tls&sni=career-dish-diamond-campbell.trycloudflare.com&type=ws&host=career-dish-diamond-campbell.trycloudflare.com&path=%2F203a4e795975a9ea&ed=2560#%F0%9F%87%A8%F0%9F%87%A6%20Canada%2C%20Montreal%20%28Ville-Marie%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 vless://166d4362-62c4-4ae4-a8b7-4ccfe808d360@cloudflare-ech.com:443?type=ws&security=tls&sni=career-dish-diamond-campbell.trycloudflare.com&host=career-dish-diamond-campbell.trycloudflare.com&path=%2F203a4e795975a9ea#%F0%9F%87%A8%F0%9F%87%A6%20Canada%2C%20Montreal%20%28Ville-Marie%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 vless://63752397-93b6-4508-960e-d02af372e220@4d4f0et.ee5.tidalnest.shop:443?encryption=none&security=reality&sni=4d4f0et.ee5.tidalnest.shop&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&sid=e8295d03424ff37a&fp=firefox&type=tcp#%F0%9F%87%AA%F0%9F%87%AA%20Estonia%2C%20Tallinn%20%7C%20%5BBL%5D
