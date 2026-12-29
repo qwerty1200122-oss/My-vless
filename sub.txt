@@ -1,7 +1,7 @@
 # profile-title: LongLife Multi-RU
 # profile-update-interval: 1
 vless://cc762291-9400-426b-893d-c946555e8686@45.12.19.163:8443?security=tls&sni=veylr.org&alpn=http%2F1.1&type=ws&host=veylr.org&path=%2Fapi%2Fv2%2Fevents&fp=android#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D
-vless://a96fc085-d299-48d2-8f1d-e3cb77ed0b69@66.90.90.165:443?encryption=none&security=tls&sni=a96fc085.ferrin.uk&alpn=h2&type=xhttp&path=%2F&host=a96fc085.ferrin.uk&mode=auto&fp=qq#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D%20Beeline
+vless://a96fc085-d299-48d2-8f1d-e3cb77ed0b69@66.90.90.165:443?encryption=none&security=tls&sni=a96fc085.ferrin.uk&alpn=h2&type=xhttp&path=%2F&host=a96fc085.ferrin.uk&mode=auto&fp=android#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D%20Beeline
 vless://ba9b8244-7eaf-4a1b-8aea-f52b62625e88@193.111.124.129:443?flow=xtls-rprx-vision&security=reality&sni=news.receptnik.com&fp=firefox&pbk=8h8t5eBWL9oERK7xWHQLFJE5j6sZdgNDQAs3EGnNbho&sid=b76dcf9e1183fe1b#%F0%9F%87%AB%F0%9F%87%B7%20France%2C%20Paris%20%7C%20%5BBL%5D
 vless://5a35eab4-740e-49dd-851b-a48c1e7bd6d6@188.114.97.1:443?path=/alf-ws-17b2&security=tls&encryption=none&insecure=0&host=wallweb-europe1-feri.orkant.dev&fp=chrome&type=ws&allowInsecure=0&sni=wallweb-europe1-feri.orkant.dev#%F0%9F%87%AB%F0%9F%87%B7%20France%2C%20Roubaix%20%7C%20%5BBL%5D
 vless://5a35eab4-740e-49dd-851b-a48c1e7bd6d6@wallweb-europe1-feri.orkant.dev:443?type=ws&security=tls&path=/alf-ws-17b2&sni=wallweb-europe1-feri.orkant.dev&fp=chrome#%F0%9F%87%AB%F0%9F%87%B7%20France%2C%20Roubaix%20%7C%20%5BBL%5D
